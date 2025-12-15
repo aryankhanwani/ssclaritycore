@@ -27,8 +27,8 @@ export default function Navigation() {
             <Image
               src="/logo.png"
               alt="S and S Clarity Core Advisory LLP logo"
-              width={240}
-              height={80}
+              width={320}
+              height={120}
               className="h-10 w-auto"
               quality={100}
               priority
