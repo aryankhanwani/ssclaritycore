@@ -12,9 +12,11 @@ export default function Footer() {
               <Image
                 src="/logo.png"
                 alt="S and S Clarity Core Advisory LLP logo"
-                width={120}
-                height={40}
-                className="h-10 w-auto object-contain brightness-0 invert"
+                width={240}
+                height={80}
+                className="h-10 w-auto brightness-0 invert"
+                quality={100}
+                unoptimized={false}
               />
             </div>
             <p className="text-gray-400 text-base leading-relaxed mb-4">
