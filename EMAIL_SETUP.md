@@ -12,11 +12,11 @@ SMTP_HOST=smtpout.secureserver.net
 SMTP_PORT=465
 
 # Your GoDaddy email credentials
-SMTP_USER=your-email@yourdomain.com
+SMTP_USER=services@ssclaritycore.com
 SMTP_PASSWORD=your-email-password
 
 # The email address where contact form submissions will be sent
-RECIPIENT_EMAIL=your-email@yourdomain.com
+RECIPIENT_EMAIL=services@ssclaritycore.com
 ```
 
 ## Step 2: Get Your GoDaddy Email Settings
@@ -60,4 +60,5 @@ If emails aren't sending:
 3. Ensure port 465 or 587 isn't blocked by your firewall
 4. Check the server logs for error messages
 5. For Office 365, you may need to enable "Less secure app access" or use an app password
+
 

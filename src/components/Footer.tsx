@@ -56,15 +56,21 @@ export default function Footer() {
             <ul className="space-y-4 text-base text-gray-400">
               <li>
                 <span className="block text-gray-500 mb-1">Email:</span>
-                <span className="text-gray-300">[Add email]</span>
+                <a href="mailto:services@ssclaritycore.com" className="text-gray-300 hover:text-white transition-colors">
+                  services@ssclaritycore.com
+                </a>
               </li>
               <li>
                 <span className="block text-gray-500 mb-1">Phone:</span>
-                <span className="text-gray-300">[Add contact number]</span>
+                <a href="tel:+918700346281" className="text-gray-300 hover:text-white transition-colors">
+                  +91 87003 46281
+                </a>
               </li>
               <li>
                 <span className="block text-gray-500 mb-1">Address:</span>
-                <span className="text-gray-300">[Add full address]</span>
+                <span className="text-gray-300">
+                  Building No. RZF - 12, KH No 44/6, Dass Garden Baprola, Suvidha Enclave, New Delhi
+                </span>
               </li>
             </ul>
           </div>

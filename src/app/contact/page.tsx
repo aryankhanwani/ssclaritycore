@@ -101,7 +101,8 @@ export default function Contact() {
                   </svg>
                 ),
                 title: "Email",
-                content: "[Add email]"
+                content: "services@ssclaritycore.com",
+                link: "mailto:services@ssclaritycore.com"
               },
               {
                 icon: (
@@ -110,7 +111,8 @@ export default function Contact() {
                   </svg>
                 ),
                 title: "Phone",
-                content: "[Add contact number]"
+                content: "+91 87003 46281",
+                link: "tel:+918700346281"
               },
               {
                 icon: (
@@ -120,7 +122,7 @@ export default function Contact() {
                   </svg>
                 ),
                 title: "Office Address",
-                content: "[Add full address]"
+                content: "Building No. RZF - 12, KH No 44/6, Dass Garden Baprola, Suvidha Enclave, New Delhi"
               }
             ].map((item, index) => (
               <div
@@ -131,7 +133,16 @@ export default function Contact() {
                   {item.icon}
                 </div>
                 <h3 className="text-2xl font-bold text-slate-900 mb-3">{item.title}</h3>
-                <p className="text-slate-700">{item.content}</p>
+                {item.link ? (
+                  <a 
+                    href={item.link} 
+                    className="text-slate-700 hover:text-slate-900 transition-colors"
+                  >
+                    {item.content}
+                  </a>
+                ) : (
+                  <p className="text-slate-700">{item.content}</p>
+                )}
               </div>
             ))}
           </div>

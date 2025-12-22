@@ -19,7 +19,7 @@ export async function POST(request: NextRequest) {
     const smtpPort = parseInt(process.env.SMTP_PORT || '465');
     const smtpUser = process.env.SMTP_USER;
     const smtpPassword = process.env.SMTP_PASSWORD;
-    const recipientEmail = process.env.RECIPIENT_EMAIL || smtpUser;
+    const recipientEmail = process.env.RECIPIENT_EMAIL || 'services@ssclaritycore.com';
 
     if (!smtpUser || !smtpPassword) {
       console.error('SMTP credentials not configured');
@@ -102,4 +102,5 @@ You can reply directly to this email to respond to ${name}.
     );
   }
 }
+
 
